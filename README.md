@@ -31,7 +31,7 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <p>As an end-user, create the following ticket
 entire mobile/online banking system is down
-<p>An end-user would create a ticket from this [site]((http://localhost/osTicket/))
+<p>An end-user would create a ticket from this [link](http://localhost/osTicket/).
 	
 <p>As a Help Desk Agent (john), observe the ticket’s properties
 	Priority
