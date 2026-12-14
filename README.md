@@ -29,11 +29,9 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h2>Lifecycle Stages</h2>
 
-<p>As an end-user, create the following ticket
-entire mobile/online banking system is down
-<p>An end-user would create a ticket from this [link](http://localhost/osTicket/).
-	
-<p>As a Help Desk Agent (john), observe the ticket’s properties
+<p>As an end-user, create the following ticket entire mobile/online banking system is down
+<p></p>An end-user would create a ticket from this link: http://www.localhost/osTicket/
+<p>As a Help Desk Agent (John), observe the ticket’s properties
 	Priority
 	Department
 	SLA
