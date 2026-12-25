@@ -1,4 +1,4 @@
-<img width="1912" height="537" alt="image" src="https://github.com/user-attachments/assets/a42353b6-5d40-4fe2-8534-bb99e979de34" /><img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
+src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
 <h1>osTicket - Ticket Lifecycle: Intake Through Resolution</h1>
