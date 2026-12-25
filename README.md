@@ -61,8 +61,12 @@ Set Properties to the ticket
 
 <p>Sign into Jane's account to respond and resolve
 <img width="1912" height="482" alt="image" src="https://github.com/user-attachments/assets/25d3e65f-2d5f-4d89-9738-50dbc8f744cc" />
+<img width="1917" height="641" alt="image" src="https://github.com/user-attachments/assets/cfe698fa-f7b4-4224-806c-331120f84137" />
 
-<p>Once Jane has resolved, she will 
+
+<p>Once Jane has resolved, she will reach out to Karen and close the ticket
+<img width="1897" height="177" alt="image" src="https://github.com/user-attachments/assets/582b21b7-4c4d-459e-9a31-48e1ba72cf4a" />
+
 
 <img width="1195" height="351" alt="image" src="https://github.com/user-attachments/assets/7bffa771-7d4d-4d88-be83-d09293856996" />
 
