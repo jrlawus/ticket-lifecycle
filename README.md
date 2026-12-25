@@ -1,4 +1,4 @@
-<p align="center">
+<img width="1911" height="1045" alt="image" src="https://github.com/user-attachments/assets/34230813-139a-4661-9846-5329b528a88d" /><p align="center">
 <img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
@@ -31,6 +31,15 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <p>As an end-user, create the following ticket entire mobile/online banking system is down
 <p></p>An end-user would create a ticket from this link: http://www.localhost/osTicket/
+Click "Open a new ticket"
+Input:
+End-user name: Karen
+End-user email: karen@techticket.com
+Help-topic: Business Critical Outage
+Issue Summary: Bank system is down
+Describe issue: The entire mobile/banking system is down. I noticed after lunch that I wasn't able to log into the system portal, I even asked the other bank tellers in my branch and they encountered the same issue.﻿
+<img width="1911" height="1045" alt="image" src="https://github.com/user-attachments/assets/efe89a4e-1b82-4181-a900-522ad44f2f58" />
+
 <p>As a Help Desk Agent (John), observe the ticket’s properties
 	Priority
 	Department
