@@ -50,10 +50,14 @@ Next, observe the newly created ticket’s properties:
 	<p>SLA
 	<p>Assigned To
 <img width="1911" height="837" alt="image" src="https://github.com/user-attachments/assets/2fb3ffea-94a3-468f-94a0-fa2907e5c039" />
+<img width="1906" height="902" alt="image" src="https://github.com/user-attachments/assets/dd10b68b-79b5-497f-9d92-5593e6f24fee" />
 
 Set Properties to the ticket
 Sev-A (1 hour, 24/7)
-Online Banking Department
+Transfer ticket from Support Department to SysAdmin Department
+<img width="1910" height="895" alt="image" src="https://github.com/user-attachments/assets/371e201c-4458-4856-964f-f60f6d14d9e1" />
+<img width="1910" height="695" alt="image" src="https://github.com/user-attachments/assets/180f0664-eaf5-4d56-91bb-fabce00479d3" />
+
 
 <img width="1195" height="351" alt="image" src="https://github.com/user-attachments/assets/7bffa771-7d4d-4d88-be83-d09293856996" />
 
