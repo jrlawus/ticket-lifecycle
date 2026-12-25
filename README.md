@@ -49,7 +49,7 @@ Next, observe the newly created ticket’s properties:
 	<p>Department
 	<p>SLA
 	<p>Assigned To
-<img width="1886" height="697" alt="image" src="https://github.com/user-attachments/assets/83e5081e-a8a1-44d3-9593-a9173fe77a0e" />
+<img width="1911" height="837" alt="image" src="https://github.com/user-attachments/assets/2fb3ffea-94a3-468f-94a0-fa2907e5c039" />
 
 Set Properties to the ticket
 Sev-A (1 hour, 24/7)
