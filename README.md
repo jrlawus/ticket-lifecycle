@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
+<img width="1912" height="537" alt="image" src="https://github.com/user-attachments/assets/a42353b6-5d40-4fe2-8534-bb99e979de34" /><img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
 <h1>osTicket - Ticket Lifecycle: Intake Through Resolution</h1>
@@ -53,11 +53,16 @@ Next, observe the newly created ticket’s properties:
 <img width="1906" height="902" alt="image" src="https://github.com/user-attachments/assets/dd10b68b-79b5-497f-9d92-5593e6f24fee" />
 
 Set Properties to the ticket
-Sev-A (1 hour, 24/7)
-Transfer ticket from Support Department to SysAdmin Department
+<p>Sev-A (1 hour, 24/7)
+<p>Transfer ticket from Support Department to SysAdmin Department & specifically to Jane of SysAdmin Department to resolve the issue
 <img width="1910" height="895" alt="image" src="https://github.com/user-attachments/assets/371e201c-4458-4856-964f-f60f6d14d9e1" />
 <img width="1910" height="695" alt="image" src="https://github.com/user-attachments/assets/180f0664-eaf5-4d56-91bb-fabce00479d3" />
+<img width="1911" height="871" alt="image" src="https://github.com/user-attachments/assets/fb5632d2-2c25-4e64-9762-c0d0db120b7e" />
 
+<p>Sign into Jane's account to respond and resolve
+<img width="1912" height="482" alt="image" src="https://github.com/user-attachments/assets/25d3e65f-2d5f-4d89-9738-50dbc8f744cc" />
+
+<p>Once Jane has resolved, she will 
 
 <img width="1195" height="351" alt="image" src="https://github.com/user-attachments/assets/7bffa771-7d4d-4d88-be83-d09293856996" />
 
@@ -67,7 +72,7 @@ Transfer ticket from Support Department to SysAdmin Department
 As an end-user, create the following ticket
 accounting department needs adobe upgrade, broken
 
-As a Help Desk Agent (john), observe the ticket’s properties
+As a Help Desk Agent (John), observe the ticket’s properties
 	Priority
 	Department
 	SLA
