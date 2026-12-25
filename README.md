@@ -41,11 +41,15 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 <p>Describe issue: The entire mobile/banking system is down. I noticed after lunch that I wasn't able to log into the system portal, I even asked the other bank tellers in my branch and they encountered the same issue.﻿
 <img width="1911" height="1045" alt="image" src="https://github.com/user-attachments/assets/efe89a4e-1b82-4181-a900-522ad44f2f58" />
 
-<p>Now, sign in as a Help Desk Agent (John) & observe the newly created ticket’s properties:
+<p>Now, sign in as a Help Desk Agent (John) 
+<img width="1915" height="617" alt="image" src="https://github.com/user-attachments/assets/c046642c-3f1d-45b1-83fb-957bdfd1568e" />
+	
+Next, observe the newly created ticket’s properties:
 	<p>Priority
 	<p>Department
 	<p>SLA
 	<p>Assigned To
+<img width="1886" height="697" alt="image" src="https://github.com/user-attachments/assets/83e5081e-a8a1-44d3-9593-a9173fe77a0e" />
 
 Set Properties to the ticket
 Sev-A (1 hour, 24/7)
