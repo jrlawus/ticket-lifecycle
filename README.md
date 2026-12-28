@@ -67,9 +67,3 @@ Set Properties to the ticket
 
 <p>Once Jane has resolved, she will reach out to Karen and close the ticket
 <img width="1897" height="177" alt="image" src="https://github.com/user-attachments/assets/582b21b7-4c4d-459e-9a31-48e1ba72cf4a" />
-
-
-<img width="1195" height="351" alt="image" src="https://github.com/user-attachments/assets/7bffa771-7d4d-4d88-be83-d09293856996" />
-
-</p>
-<p>
